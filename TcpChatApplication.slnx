@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChatClient/ChatClient.csproj" Id="9c09350f-489b-4019-86a2-f06176c7b3f8" />
+  <Project Path="ChatServer/ChatServer.csproj" Id="34772831-0c20-46d0-9161-f3f5b26719c3" />
+</Solution>
